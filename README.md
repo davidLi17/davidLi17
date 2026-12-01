@@ -1,8 +1,12 @@
 <h1 align="center">Hi 👋, I'm David Li</h1>
 
 <h3 align="center">
-Full-Stack Engineer at ByteDance · React & TypeScript · AI Agents & Developer Tools
+Full-Stack Engineer at ByteDance · Commercialization · Customer Growth
 </h3>
+
+<p align="center">
+  React & TypeScript · AI Agents & Developer Tools
+</p>
 
 <p align="center">
   I build practical products, developer tools, and AI-powered workflows.
@@ -12,7 +16,7 @@ Full-Stack Engineer at ByteDance · React & TypeScript · AI Agents & Developer 
   <img src="https://komarev.com/ghpvc/?username=davidLi17&label=Profile%20views&color=0e75b6&style=flat" alt="davidLi17" />
 </p>
 
-- 💼 I’m currently working as a **Full-Stack Engineer at ByteDance**
+- 💼 I’m currently working as a **Full-Stack Engineer on the Customer Growth team within ByteDance’s Commercialization business**
 
 - ⚛️ My main stack is **React, TypeScript, Vite and Tailwind CSS**, with **NestJS** for backend development
 
