@@ -1,22 +1,22 @@
 <h1 align="center">Hi 👋, I'm David Li</h1>
 
 <h3 align="center">
-Frontend Engineer at ByteDance · React & TypeScript · AI Agents & Developer Tools
+Full-Stack Engineer at ByteDance · React & TypeScript · AI Agents & Developer Tools
 </h3>
 
 <p align="center">
-  I build practical products, developer tools, and AI-assisted workflows.
+  I build practical products, developer tools, and AI-powered workflows.
 </p>
 
 <p align="left">
   <img src="https://komarev.com/ghpvc/?username=davidLi17&label=Profile%20views&color=0e75b6&style=flat" alt="davidLi17" />
 </p>
 
-- 💼 I’m currently working as a **Frontend Engineer at ByteDance**
+- 💼 I’m currently working as a **Full-Stack Engineer at ByteDance**
 
 - ⚛️ My main stack is **React, TypeScript, Vite and Tailwind CSS**, with **NestJS** for backend development
 
-- 🤖 I’m exploring **AI Agents and Coding Agents for software development automation**
+- 🤖 I’m exploring **AI Agents and Coding Agents for AI-powered Software Development**
 
 - 🛠️ I enjoy building **developer tools, browser extensions and productivity products**
 
@@ -25,12 +25,12 @@ Frontend Engineer at ByteDance · React & TypeScript · AI Agents & Developer To
 <h3 align="left">Featured Projects:</h3>
 
 - 🧠 <a href="https://github.com/davidLi17/humanTextReact"><b>HumanTextReact</b></a>  
-  An AI-powered browser extension that converts complex and jargon-heavy content into clear, easy-to-understand language.
+  An AI-powered browser extension that rewrites complex and jargon-heavy content into clear, easy-to-understand language.
 
 - 📊 <a href="https://github.com/davidLi17/Log-Rush"><b>LogRush</b></a>  
-  A VS Code extension for quickly inserting, managing, navigating, highlighting, and cleaning up console log statements in JavaScript and TypeScript projects.
+  A VS Code extension for quickly inserting, organizing, navigating, highlighting, and removing console.log statements in JavaScript and TypeScript projects.
 
-<h3 align="left">Languages and Tools:</h3>
+<h3 align="left">Tech Stack & Tools:</h3>
 
 <p align="left">
 
