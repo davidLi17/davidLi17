@@ -16,9 +16,9 @@ Full-Stack Engineer at ByteDance · React & TypeScript · AI Agents & Developer 
 
 - ⚛️ My main stack is **React, TypeScript, Vite and Tailwind CSS**, with **NestJS** for backend development
 
-- 🤖 I’m exploring **AI Agents and Coding Agents for AI-powered Software Development**
+- 🤖 I’m exploring **AI Agents and Coding Agents to automate software development workflows.**
 
-- 🛠️ I enjoy building **developer tools, browser extensions and productivity products**
+- 🛠️ I enjoy building **developer tools, browser extensions, and productivity tools.**
 
 - 🚀 I care about turning real problems into practical products that I actually use
 
