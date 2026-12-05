@@ -28,11 +28,11 @@ Full-Stack Engineer at ByteDance · Commercialization · Customer Growth
 
 <h3 align="left">Featured Projects:</h3>
 
-- 🧠 <a href="https://github.com/davidLi17/humanTextReact"><b>HumanTextReact</b></a>  
-  An AI-powered browser extension that rewrites complex and jargon-heavy content into clear, easy-to-understand language.
+- 🔍 <a href="https://github.com/davidLi17/agent-sessions"><b>agent-sessions</b></a>  
+  A read-only CLI and Agent Skill that unifies conversation history across Codex, Claude Code, Antigravity, TRAE CLI, and DeepSeek Harness, enabling cross-agent context retrieval and handoffs.
 
-- 📊 <a href="https://github.com/davidLi17/Log-Rush"><b>LogRush</b></a>  
-  A VS Code extension for quickly inserting, organizing, navigating, highlighting, and removing console.log statements in JavaScript and TypeScript projects.
+- 🛠️ <a href="https://github.com/nwverse/persona/pulls?q=is%3Apr+author%3AdavidLi17+is%3Amerged"><b>Persona — Open Source Contributions</b></a>  
+  Contributed upstream fixes for AI agent orchestration and runtime reliability, including Windows Herdr launches, mobile live terminal streaming, workspace recovery, and model configuration.
 
 <h3 align="left">Tech Stack & Tools:</h3>
 
